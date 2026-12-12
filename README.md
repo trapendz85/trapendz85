@@ -1,16 +1,13 @@
-## Hi there 👋
+# hello from Australia, i'm trapendz85 👋
 
-<!--
-**trapendz85/trapendz85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting smooth cross-platform mobile apps with Flutter & React Native. Based in Australia.
 
-Here are some ideas to get you started:
+- rewrites it once, then leaves it alone
+- shipping small and often
+- keeps notes about offline-first apps that will never be published
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trapendz85&layout=compact&langs_count=8&hide_border=true&theme=onedark" alt="Top languages" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=trapendz85&hide_border=true&theme=github" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Flutter-58a6ff?style=for-the-badge&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/React%20Native-58a6ff?style=for-the-badge&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/TypeScript-58a6ff?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Firebase-58a6ff?style=for-the-badge&logoColor=white" alt="Firebase" />
